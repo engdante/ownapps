@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OwnApps – apps you own</title>
+<meta name="description" content="Small Android apps that work on your phone, not on a server. No ads, no account, no subscription. Your data stays on your phone.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --paper:#F6F1E7; --card:#FBF8F2; --ink:#3B2C20; --soft:#6B5A4C; --line:#E4DACB; --clay:#B5532E; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.6 Georgia,'Times New Roman',serif; }
+  a { color:var(--clay); }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+
+  header { padding:72px 0 40px; text-align:center; }
+  header img.lockup { width:min(420px, 80vw); height:auto; }
+  header h1 { font-size:clamp(34px, 5vw, 52px); line-height:1.15; margin:28px 0 14px; letter-spacing:-.5px; }
+  header p.lead { font-size:21px; color:var(--soft); max-width:640px; margin:0 auto; }
+
+  .promises { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin:36px 0 0; padding:0; list-style:none; }
+  .promises li { background:var(--card); border:1px solid var(--line); border-radius:999px; padding:8px 18px; font-size:16px; }
+
+  h2 { font-size:30px; margin:64px 0 8px; letter-spacing:-.3px; }
+  .sub { color:var(--soft); margin:0 0 28px; }
+
+  .apps { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(310px, 100%), 1fr)); gap:22px; }
+  .app { background:var(--card); border:1px solid var(--line); border-radius:22px; overflow:hidden; display:flex; flex-direction:column; }
+  .app .top { background:var(--accent); color:var(--paper); padding:24px; display:flex; align-items:center; gap:18px; }
+  .app .top img { width:76px; height:76px; border-radius:18px; box-shadow:0 8px 20px rgba(0,0,0,.25); flex:none; }
+  .app .top h3 { margin:0; font-size:23px; line-height:1.2; }
+  .app .top span { font-size:15px; opacity:.85; }
+  .app .body { padding:20px 24px 24px; display:flex; flex-direction:column; flex:1; }
+  .app .body p { margin:0 0 12px; }
+  .app ul { margin:0 0 20px; padding-left:20px; color:var(--soft); font-size:16px; }
+  .app .actions { margin-top:auto; display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .btn { display:inline-block; border-radius:999px; padding:9px 18px; font-size:15px; text-decoration:none; }
+  .btn.play { background:var(--accent); color:var(--paper); }
+  .btn.soon { border:1px dashed var(--soft); color:var(--soft); }
+  .btn.link { color:var(--soft); padding-left:4px; text-decoration:underline; }
+
+  .why { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:22px; }
+  .why div { border-top:3px solid var(--clay); padding-top:14px; }
+  .why h3 { margin:0 0 6px; font-size:20px; }
+  .why p { margin:0; color:var(--soft); font-size:16px; }
+
+  .coffee { margin:64px 0 0; background:var(--ink); color:var(--paper); border-radius:22px; padding:36px; display:flex; gap:24px; align-items:center; }
+  .coffee svg { flex:none; width:64px; height:64px; color:#F2B784; }
+  .coffee h2 { margin:0 0 6px; font-size:26px; }
+  .coffee p { margin:0; color:#E9DFD0; }
+
+  footer { margin:64px 0 0; padding:28px 0 48px; border-top:1px solid var(--line); color:var(--soft); font-size:15px; display:flex; flex-wrap:wrap; gap:8px 28px; justify-content:space-between; }
+  @media (max-width:560px) { .coffee { flex-direction:column; text-align:center; padding:28px 22px; } header { padding-top:48px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img class="lockup" src="assets/lockup.svg" alt="ownapps">
+  <h1>Apps you own.</h1>
+  <p class="lead">Small Android apps that do one thing well and work on your phone, not on someone else's server.</p>
+  <ul class="promises">
+    <li>No ads</li><li>No account</li><li>No subscription</li><li>Your data stays on your phone</li>
+  </ul>
+</header>
+
+<h2>The apps</h2>
+<p class="sub">All in English, for Android. Coming to Google Play soon.</p>
+
+<div class="apps">
+
+  <article class="app" style="--accent:#1F3A5F">
+    <div class="top"><img src="assets/icon-autobook-512.png" alt=""><div><h3>Auto Book</h3><span>Offline audiobooks</span></div></div>
+    <div class="body">
+      <p>Turn your EPUB, PDF and TXT books into audiobooks with natural voices that run on your phone.</p>
+      <ul><li>Listen to the voices first, then choose</li><li>Thousands of classics from Project Gutenberg</li><li>Make M4B or MP3 audiobooks to keep</li></ul>
+      <div class="actions"><span class="btn soon">Google Play · soon</span><a class="btn link" href="autobook/privacy/">Privacy</a><a class="btn link" href="https://github.com/engdante/AutoBook">Source</a></div>
+    </div>
+  </article>
+
+  <article class="app" style="--accent:#1F6B53">
+    <div class="top"><img src="assets/icon-samplegenyo-512.png" alt=""><div><h3>SampleGen Yo</h3><span>AI sound effects</span></div></div>
+    <div class="body">
+      <p>Type a sound, get a sample. Sound effects made by AI right on your phone, after a one-time model download.</p>
+      <ul><li>"Distant thunder", "door slam", anything</li><li>Three takes of every sound</li><li>Share as WAV or save to Music</li></ul>
+      <div class="actions"><span class="btn soon">Google Play · soon</span><a class="btn link" href="samplegenyo/privacy/">Privacy</a></div>
+    </div>
+  </article>
+
+  <article class="app" style="--accent:#9A3A22">
+    <div class="top"><img src="assets/icon-iching-512.png" alt=""><div><h3>I Ching</h3><span>Book of Changes</span></div></div>
+    <div class="body">
+      <p>Cast with coins or yarrow stalks and read the classic text in James Legge's translation.</p>
+      <ul><li>Coins, yarrow stalks or your own lines</li><li>All 64 hexagrams and the trigrams</li><li>A private journal of your readings</li></ul>
+      <div class="actions"><span class="btn soon">Google Play · soon</span><a class="btn link" href="iching/privacy/">Privacy</a></div>
+    </div>
+  </article>
+
+  <article class="app" style="--accent:#7D5800">
+    <div class="top"><img src="assets/icon-brickbuilder-512.png" alt=""><div><h3>Brick Builder 3D</h3><span>Build layer by layer</span></div></div>
+    <div class="body">
+      <p>Build with virtual bricks one layer at a time, then see your model in 3D and find out if it stands.</p>
+      <ul><li>Kits with a set number of every brick</li><li>Turn and zoom the model in 3D</li><li>Share your models as files</li></ul>
+      <div class="actions"><span class="btn soon">Google Play · soon</span><a class="btn link" href="brickbuilder/privacy/">Privacy</a></div>
+    </div>
+  </article>
+
+  <article class="app" style="--accent:#0F6E74">
+    <div class="top"><img src="assets/icon-hiddensounds-512.png" alt=""><div><h3>Hidden Sounds</h3><span>Spectrogram</span></div></div>
+    <div class="body">
+      <p>Find the quiet sounds hidden in a recording and hear each one on its own.</p>
+      <ul><li>Record your room or open a file</li><li>See every sound on a spectrogram</li><li>Solo or mute a sound, or draw a box</li></ul>
+      <div class="actions"><span class="btn soon">Google Play · soon</span><a class="btn link" href="hiddensounds/privacy/">Privacy</a></div>
+    </div>
+  </article>
+
+</div>
+
+<h2>Why "own" apps</h2>
+<p class="sub">The same promises in every app.</p>
+<div class="why">
+  <div><h3>On your phone</h3><p>The work happens on your phone. No servers of ours, no cloud in between.</p></div>
+  <div><h3>Nothing to sign up for</h3><p>No account, no e-mail, no login. Open the app and use it.</p></div>
+  <div><h3>No ads, no tracking</h3><p>No ads, no analytics, no tracking. Each privacy policy lists every site an app talks to, and why.</p></div>
+  <div><h3>Free to use</h3><p>No subscription and nothing locked. Every feature is there from the start.</p></div>
+</div>
+
+<section class="coffee">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg>
+  <div>
+    <h2>If you like them, you can buy me a coffee</h2>
+    <p>Every app has a small "Buy me a coffee" button. Tips go through Google Play, unlock nothing, and keep the apps going.</p>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 OwnApps</span>
+  <span>Contact: <a href="mailto:ownapps.support@gmail.com">ownapps.support@gmail.com</a></span>
+</footer>
+
+</div>
+</body>
+</html>
